@@ -33,3 +33,4 @@ maths = col1.number_input("Maths", min_value=0, max_value=100, value=80)
 #         then: st.bar_chart(data, x="Subject", y="Marks")
 
 # TODO 5 (extra): if the average is 75 or more, show st.success("🏆 Distinction!").
+# Run the starter. Keep it running: save the file after each TODO and watch the page update
